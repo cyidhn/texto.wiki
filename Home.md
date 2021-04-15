@@ -1,0 +1,3 @@
+Bienvenue sur le wiki de texto !
+
+En cours de rédaction...
